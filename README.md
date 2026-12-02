@@ -7,6 +7,7 @@ on camera and checked with a verify script. One folder per video:
 |---|---|
 | [colima-docker-mac-basics](colima-docker-mac-basics/) | [Replace Docker Desktop with Colima on your Mac: $0 vs $24/mo](https://youtu.be/Y1gBhMzgs_s) |
 | [lmstudio-install-chat-mac](lmstudio-install-chat-mac/) | Local AI on your Mac with LM Studio: a 2.10 GB model, Wi-Fi off |
+| [lmstudio-json-output-mac](lmstudio-json-output-mac/) | Prompt or schema for local AI JSON on a Mac: LM Studio's schema, 12/12 |
 | [lmstudio-local-api-mac](lmstudio-local-api-mac/) | 1.56 s for a local AI answer from Python: LM Studio on a Mac mini |
 | [lmstudio-mlx-vs-gguf-mac](lmstudio-mlx-vs-gguf-mac/) | Faster local AI on your 16 GB Mac with LM Studio: one format won |
 | [local-ai-memory-measured-mac](local-ai-memory-measured-mac/) | Local AI on your 16 GB Mac with Ollama: 5.3 GB for an 8B model |

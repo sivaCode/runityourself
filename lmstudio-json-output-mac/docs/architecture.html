@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prompt or schema for local AI JSON on a Mac: LM Studio&#x27;s schema, 12/12: what it builds</title>
+<style>
+:root { --night:#0B0F14; --ink:#111418; --paper:#F4F1E8; --grey:#C9CED6; --yellow:#FFD21A; }
+body { margin:0; background:var(--night); color:var(--paper); font:17px/1.5 -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+main { max-width:1240px; margin:0 auto; padding:40px 20px 60px; }
+h1 { font-size:28px; margin:0 0 6px; } .rule { width:120px; height:6px; background:var(--yellow); border-radius:3px; margin:0 0 28px; }
+svg { width:100%; height:auto; display:block; }
+.n rect { fill:var(--ink); stroke:rgba(201,206,214,.35); stroke-width:1.5; }
+.n { opacity:0; animation:in .6s ease forwards; }
+.nl { fill:var(--paper); font-size:21px; font-weight:650; } .ns { fill:var(--grey); font-size:15px; }
+.e { fill:none; stroke:var(--grey); stroke-width:2.4; stroke-dasharray:600; stroke-dashoffset:600; animation:draw 1s ease forwards; }
+.el { fill:var(--grey); font-size:14px; text-anchor:middle; }
+ol { color:var(--grey); max-width:900px; } a { color:var(--paper); }
+footer { margin-top:30px; color:var(--grey); font-size:14px; }
+@keyframes in { to { opacity:1; } } @keyframes draw { to { stroke-dashoffset:0; } }
+@media (prefers-reduced-motion: reduce) { .n, .e { animation:none; opacity:1; stroke-dashoffset:0; } }
+</style></head>
+<body><main><h1>Prompt or schema for local AI JSON on a Mac: LM Studio&#x27;s schema, 12/12</h1><div class="rule"></div>
+<svg viewBox="0 0 1510 452" role="img" aria-label="Prompt or schema for local AI JSON on a Mac: LM Studio&#x27;s schema, 12/12"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#C9CED6"/></marker></defs><path class="e" style="animation-delay:0.40s" d="M270,102 C353,102 353,226 436,226" marker-end="url(#a)"/><path class="e" style="animation-delay:0.65s" d="M670,226 C753,226 753,164 836,164" marker-end="url(#a)"/><text class="el" x="753" y="187">/v1/chat/completions</text><path class="e" style="animation-delay:0.90s" d="M270,226 C553,226 553,164 836,164" marker-end="url(#a)"/><path class="e" style="animation-delay:1.15s" d="M1070,164 C1153,164 1153,226 1236,226" marker-end="url(#a)"/><text class="el" x="1153" y="187">grammar</text><path class="e" style="animation-delay:1.40s" d="M270,350 C753,350 753,226 1236,226" marker-end="url(#a)"/><path class="e" style="animation-delay:1.65s" d="M670,226 C753,226 753,288 836,288" marker-end="url(#a)"/><text class="el" x="753" y="249">reply</text><g class="n" style="animation-delay:0.00s"><rect x="40" y="60" width="230" height="84" rx="14"/><text class="nl" x="60" y="96">Invented invoices</text><text class="ns" x="60" y="122">12 + prompt.txt</text></g><g class="n" style="animation-delay:0.15s"><rect x="40" y="184" width="230" height="84" rx="14"/><text class="nl" x="60" y="220">schema.json</text><text class="ns" x="60" y="246">response_format</text></g><g class="n" style="animation-delay:0.30s"><rect x="40" y="308" width="230" height="84" rx="14"/><text class="nl" x="60" y="344">Granite 4.1</text><text class="ns" x="60" y="370">3B · 8B GGUF</text></g><g class="n" style="animation-delay:0.45s"><rect x="440" y="184" width="230" height="84" rx="14"/><text class="nl" x="460" y="220">Python script</text><text class="ns" x="460" y="246">openai client</text></g><g class="n" style="animation-delay:0.60s"><rect x="840" y="122" width="230" height="84" rx="14"/><text class="nl" x="860" y="158">llmster server</text><text class="ns" x="860" y="184">127.0.0.1:1234 /v1</text></g><g class="n" style="animation-delay:0.75s"><rect x="840" y="246" width="230" height="84" rx="14"/><text class="nl" x="860" y="282">jsonschema</text><text class="ns" x="860" y="308">parse · match · score</text></g><g class="n" style="animation-delay:0.90s"><rect x="1240" y="184" width="230" height="84" rx="14"/><text class="nl" x="1260" y="220">llama.cpp</text><text class="ns" x="1260" y="246">grammar sampling</text></g></svg>
+<ol><li>A Python script sends each invented invoice to port twelve thirty-four.</li><li>With a schema attached, llama.cpp&#x27;s grammar limits what Granite can write.</li><li>jsonschema checks each reply, and the script keeps score.</li></ol>
+<footer>Run It Yourself · <a href="../README.md">back to the folder</a></footer>
+</main></body></html>
