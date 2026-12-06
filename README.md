@@ -12,6 +12,7 @@ on camera and checked with a verify script. One folder per video:
 | [lmstudio-local-api-mac](lmstudio-local-api-mac/) | 1.56 s for a local AI answer from Python: LM Studio on a Mac mini |
 | [lmstudio-mlx-vs-gguf-mac](lmstudio-mlx-vs-gguf-mac/) | Faster local AI on your 16 GB Mac with LM Studio: one format won |
 | [local-ai-memory-measured-mac](local-ai-memory-measured-mac/) | Local AI on your 16 GB Mac with Ollama: 5.3 GB for an 8B model |
+| [lora-what-why-text-voice-image](lora-what-why-text-voice-image/) | 85.1 MB file teaches local AI an icon style: LoRA on a Mac |
 | [open-webui-ollama-mac](open-webui-ollama-mac/) | Replace ChatGPT Plus with Open WebUI and Ollama on your Mac |
 | [paperless-ngx-mac](paperless-ngx-mac/) | Replace Evernote for scanned paperwork with Paperless-ngx on your Mac |
 | [private-ai-chat-ollama-mac](private-ai-chat-ollama-mac/) | Run a private AI chatbot on your Mac with Ollama: real speed numbers |
